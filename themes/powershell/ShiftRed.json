@@ -1,0 +1,18 @@
+{
+  "name": "ShiftRed",
+  "PowerShell": {
+    "Command": "#ED4148",
+    "Parameter": "#E5B567",
+    "String": "#8CCF85",
+    "Variable": "#C792EA",
+    "Operator": "#E9E9ED",
+    "Number": "#78C8D0",
+    "Type": "#78C8D0",
+    "Comment": "#77777F",
+    "Error": "#F07178",
+    "Default": "#E9E9ED",
+    "ContinuationPrompt": "#A31621",
+    "Member": "#B5C8D8",
+    "Keyword": "#ED4148"
+  }
+}

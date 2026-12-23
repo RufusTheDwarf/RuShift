@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Rufshift mark</title>
+  <rect width="128" height="128" rx="24" fill="#101012"/>
+  <path d="M18 34h45l25 30-25 30H18l25-30-25-30Z" fill="none" stroke="#ED4148" stroke-width="10" stroke-linejoin="miter"/>
+  <path d="M55 34h20l25 30-25 30H55l25-30-25-30Z" fill="none" stroke="#A31621" stroke-width="8" stroke-linejoin="miter"/>
+</svg>

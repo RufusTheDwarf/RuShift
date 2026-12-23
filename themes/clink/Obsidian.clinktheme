@@ -1,0 +1,23 @@
+# Name: Rufshift Obsidian
+# Original color theme created for Rufshift.
+
+[set]
+color.arg=#E4E1E5
+color.arginfo=italic #77747D
+color.argmatcher=#D75B65
+color.cmd=#D75B65
+color.cmdredir=#8ABFC1
+color.cmdsep=#9C3944
+color.comment_row=#77747D
+color.common_match_prefix=#D75B65
+color.description=#77747D
+color.doskey=#B7A0D8
+color.envvars=#8ABFC1
+color.executable=#A6C68A
+color.flag=#D7B879
+color.input=#E4E1E5
+color.message=#77747D
+color.prompt=#D75B65
+color.suggestion=#77747D
+color.unexpected=#9C3944
+color.unrecognized=#E06C75

@@ -1,0 +1,18 @@
+{
+  "name": "Abyss",
+  "PowerShell": {
+    "Command": "#E05B67",
+    "Parameter": "#D7B879",
+    "String": "#9CCB9B",
+    "Variable": "#B9A5E8",
+    "Operator": "#DBE7F2",
+    "Number": "#74C8D1",
+    "Type": "#74C8D1",
+    "Comment": "#6F8298",
+    "Error": "#F07178",
+    "Default": "#DBE7F2",
+    "ContinuationPrompt": "#235B8E",
+    "Member": "#9CB5CC",
+    "Keyword": "#E05B67"
+  }
+}

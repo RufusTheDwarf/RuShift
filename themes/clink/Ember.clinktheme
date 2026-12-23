@@ -1,0 +1,23 @@
+# Name: Rufshift Ember
+# Original color theme created for Rufshift.
+
+[set]
+color.arg=#F2E8DF
+color.arginfo=italic #8B7771
+color.argmatcher=#FF6B4A
+color.cmd=#FF6B4A
+color.cmdredir=#69C4C9
+color.cmdsep=#C43B32
+color.comment_row=#8B7771
+color.common_match_prefix=#FF6B4A
+color.description=#8B7771
+color.doskey=#E8A0A0
+color.envvars=#69C4C9
+color.executable=#B8CF82
+color.flag=#F0B35A
+color.input=#F2E8DF
+color.message=#8B7771
+color.prompt=#FF6B4A
+color.suggestion=#8B7771
+color.unexpected=#C43B32
+color.unrecognized=#FF5548

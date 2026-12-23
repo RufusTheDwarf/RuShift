@@ -1,0 +1,18 @@
+{
+  "name": "Obsidian",
+  "PowerShell": {
+    "Command": "#D75B65",
+    "Parameter": "#D7B879",
+    "String": "#A6C68A",
+    "Variable": "#B7A0D8",
+    "Operator": "#E4E1E5",
+    "Number": "#8ABFC1",
+    "Type": "#8ABFC1",
+    "Comment": "#77747D",
+    "Error": "#E06C75",
+    "Default": "#E4E1E5",
+    "ContinuationPrompt": "#9C3944",
+    "Member": "#B6A6B8",
+    "Keyword": "#D75B65"
+  }
+}

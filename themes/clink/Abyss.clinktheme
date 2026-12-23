@@ -1,0 +1,23 @@
+# Name: Rufshift Abyss
+# Original color theme created for Rufshift.
+
+[set]
+color.arg=#DBE7F2
+color.arginfo=italic #6F8298
+color.argmatcher=#E05B67
+color.cmd=#E05B67
+color.cmdredir=#74C8D1
+color.cmdsep=#235B8E
+color.comment_row=#6F8298
+color.common_match_prefix=#E05B67
+color.description=#6F8298
+color.doskey=#B9A5E8
+color.envvars=#74C8D1
+color.executable=#9CCB9B
+color.flag=#D7B879
+color.input=#DBE7F2
+color.message=#6F8298
+color.prompt=#E05B67
+color.suggestion=#6F8298
+color.unexpected=#235B8E
+color.unrecognized=#F07178

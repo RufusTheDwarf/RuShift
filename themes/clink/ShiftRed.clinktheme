@@ -1,0 +1,23 @@
+# Name: Rufshift ShiftRed
+# Original color theme created for Rufshift.
+
+[set]
+color.arg=#E9E9ED
+color.arginfo=italic #77777F
+color.argmatcher=#ED4148
+color.cmd=#ED4148
+color.cmdredir=#78C8D0
+color.cmdsep=#A31621
+color.comment_row=#77777F
+color.common_match_prefix=#ED4148
+color.description=#77777F
+color.doskey=#C792EA
+color.envvars=#78C8D0
+color.executable=#8CCF85
+color.flag=#E5B567
+color.input=#E9E9ED
+color.message=#77777F
+color.prompt=#ED4148
+color.suggestion=#77777F
+color.unexpected=#A31621
+color.unrecognized=#F07178

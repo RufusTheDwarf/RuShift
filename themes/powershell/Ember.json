@@ -1,0 +1,18 @@
+{
+  "name": "Ember",
+  "PowerShell": {
+    "Command": "#FF6B4A",
+    "Parameter": "#F0B35A",
+    "String": "#B8CF82",
+    "Variable": "#E8A0A0",
+    "Operator": "#F2E8DF",
+    "Number": "#69C4C9",
+    "Type": "#69C4C9",
+    "Comment": "#8B7771",
+    "Error": "#FF5548",
+    "Default": "#F2E8DF",
+    "ContinuationPrompt": "#C43B32",
+    "Member": "#E1C1A4",
+    "Keyword": "#FF6B4A"
+  }
+}
